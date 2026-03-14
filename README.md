@@ -14,13 +14,13 @@ and generates a **Detailed Diagnostic Report (DDR)** using an LLM.
 
 pip install -r requirements.txt
 
-3. Add your OpenAI API key
+3. Add your API key
 
-export OPENAI_API_KEY="your_key_here"
+export API_KEY="your_key_here"
 
 Windows (PowerShell):
 
-$env:OPENAI_API_KEY="your_key_here"
+$env:API_KEY="your_key_here"
 
 4. Run the app
 
