@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.env.local
+*.key
+# Never commit your API keys!
+DDR_Report.docx
+.DS_Store
+venv/
+env/
+*.egg-info/
+dist/
+build/
